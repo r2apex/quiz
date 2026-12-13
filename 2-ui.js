@@ -75,6 +75,7 @@
         { id: "pharmacology7", title: "Quiz VII", desc: "Mechanisms of Drug A. & Types of Antagonism", q: 28 },
         { id: "pharmacology8", title: "Quiz VIII", desc: "Signaling Mechanisms & Drug Action", q: 24 },
         { id: "pharmacology9", title: "Quiz IX", desc: "Dose-Response Curves & Receptor Regulation", q: 24 },
+        { id: "pharmacology10", title: "Quiz X", desc: "Drug Interactions & ADRs", q: 24 },
       ],
       notes: ["Four receptor types in one line: ion channel = milliseconds, G protein = seconds through cAMP or IP3, tyrosine kinase = insulin and growth factors, nuclear = hours through gene expression.", "Gs raises cAMP, Gi lowers it: salbutamol raises it and the bronchi relax, propranolol lowers it and they tighten.", "Steroid and thyroid hormones are lipid soluble, so their receptors sit inside the cell, not on the membrane.", "Nuclear receptor effects start in 30 minutes to hours and outlast the drug, because the proteins it made turn over slowly.", "HSP-90 keeps the nuclear receptor quiet until the ligand arrives; then it leaves and the receptor enters the nucleus.", "cAMP is neither good nor bad in itself: it relaxes bronchial muscle, speeds the heart and releases liver glucose, depending on the cell."]
     },
