@@ -167,11 +167,13 @@
         { id: "psychology1", title: "Quiz I", desc: "Introduction", q: 44 },
         { id: "psychology2", title: "Quiz II", desc: "Personality", q: 58 },
         { id: "psychology3", title: "Quiz III", desc: "Motivation", q: 24 },
+        { id: "psychology4", title: "Quiz IV", desc: "Emotions", q: 24 },
       ],
       notes: [
         "Motivation moves from need to drive to incentive, and its components are the origin, direction, maintenance and cessation of behavior.",
         "Inherited motives are universal, present at birth and permanent (physiological, survival, emergency and objective), while acquired motives are social or individual ones learned from the environment.",
-        "Maslow's order runs physiological, safety, social, esteem, then self actualization, and a need must be at least partly satisfied before the next one takes over."
+        "Maslow's order runs physiological, safety, social, esteem, then self actualization, and a need must be at least partly satisfied before the next one takes over.",
+        "Physiological arousal sets the intensity of an emotion while cognitive appraisal decides which emotion it is, and mood is the prolonged, less intense state without a triggering event."
       ]
     },
     {
