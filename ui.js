@@ -57,8 +57,17 @@
         { id: "biochemistry2", title: "Quiz II", desc: "Carbohydrates 2", q: 52 },
         { id: "biochemistry3", title: "Quiz III", desc: "Chemistry Of Proteins", q: 55 },
         { id: "biochemistry4", title: "Quiz IV", desc: "Lipids", q: 44 },
+        { id: "biochemistry5", title: "Quiz V", desc: "Fat-Soluble Vitamins", q: 24 },
       ],
-      notes: []
+      notes: [
+        "ADEK are the fat-soluble vitamins, absorbed in chylomicrons, so any fat malabsorption hits all four.",
+        "Vitamin A: 11-cis retinal plus opsin makes rhodopsin, and light flips it to all-trans retinal, which is the step that fires the nerve impulse.",
+        "Beta-carotene is the strongest provitamin and splits into two retinal molecules.",
+        "Vitamin D needs two hydroxylations: 25 in the liver, then 1-alpha in the kidney, and PTH switches on the kidney step.",
+        "Rickets is the child, osteomalacia is the adult, both from vitamin D deficiency.",
+        "Vitamin E is the first line of defence against lipid peroxidation, and alpha-tocopherol is the most potent form.",
+        "Vitamin K: K1 from plants, K2 from gut bacteria, K3 synthetic and most potent; it activates prothrombin and osteocalcin."
+      ]
     },
     {
       id: "pharmacology",
