@@ -155,11 +155,13 @@
       subtitle: "",
       quizzes: [
         { id: "scientific-writing1", title: "Quiz I", desc: "Communication & Patient-Centered Care", q: 24 },
+        { id: "scientific-writing2", title: "Quiz II", desc: "Feedback, Barriers & Nonverbal Communication", q: 24 },
       ],
       notes: [
         "Communication is a two way process of exchanging data, information, ideas and emotions, and the model has five elements: sender, message, receiver, feedback and barriers.",
         "In some situations 55 percent or more of the message is carried nonverbally, and encoding turns thoughts into communication while decoding turns communication back into thoughts.",
-        "Patient centered care rests on understanding the illness experience, seeing the patient as a person, sharing power, building a therapeutic alliance and being aware of your own responses."
+        "Patient centered care rests on understanding the illness experience, seeing the patient as a person, sharing power, building a therapeutic alliance and being aware of your own responses.",
+        "55 to 95 percent of communication is nonverbal, kinesics is body movement and proxemics is space, with intimate under 45 cm, personal 45 cm to 1.2 m, social 1.2 to 3.6 m and public beyond that."
       ]
     },
     {
