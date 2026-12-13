@@ -58,6 +58,7 @@
         { id: "biochemistry3", title: "Quiz III", desc: "Chemistry Of Proteins", q: 55 },
         { id: "biochemistry4", title: "Quiz IV", desc: "Lipids", q: 44 },
         { id: "biochemistry5", title: "Quiz V", desc: "Fat-Soluble Vitamins", q: 24 },
+        { id: "biochemistry6", title: "Quiz VI", desc: "Water-Soluble Vitamins", q: 24 },
       ],
       notes: [
         "ADEK are the fat-soluble vitamins, absorbed in chylomicrons, so any fat malabsorption hits all four.",
