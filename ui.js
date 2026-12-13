@@ -154,9 +154,13 @@
       icon: "pen",
       subtitle: "",
       quizzes: [
-        // { id: "scientific-writing-quiz-1", title: "Quiz I", desc: "Short description", q: 20 },
+        { id: "scientific-writing1", title: "Quiz I", desc: "Communication & Patient-Centered Care", q: 24 },
       ],
-      notes: []
+      notes: [
+        "Communication is a two way process of exchanging data, information, ideas and emotions, and the model has five elements: sender, message, receiver, feedback and barriers.",
+        "In some situations 55 percent or more of the message is carried nonverbally, and encoding turns thoughts into communication while decoding turns communication back into thoughts.",
+        "Patient centered care rests on understanding the illness experience, seeing the patient as a person, sharing power, building a therapeutic alliance and being aware of your own responses."
+      ]
     },
     {
       id: "psychology",
