@@ -107,6 +107,7 @@
         { id: "ceutics7", title: "Quiz VII", desc: "Solutions", q: 24 },
         { id: "ceutics8", title: "Quiz VIII", desc: "Aqueous Solutions: Syrups", q: 24 },
         { id: "ceutics9", title: "Quiz IX", desc: "Mixtures & Non-Aqueous Solvents", q: 24 },
+        { id: "ceutics10", title: "Quiz X", desc: "Suspensions", q: 24 },
       ],
       notes: [
         "Emulsifier mechanism decides the film: surfactants give a monomolecular film, acacia and gelatin a multimolecular one, and bentonite or talc a solid particle film.",
@@ -114,7 +115,10 @@
         "Acacia is the oral emulsifier, tragacanth is only a thickener, and the sterol agents such as beeswax give w/o.",
         "Anionic soaps work at alkaline pH, cationic quaternary compounds at acidic pH and they are antimicrobial, lecithin is the amphoteric one, and non-ionic agents are the largest and most pH tolerant group.",
         "Internal phase limits: 50 to 74 percent for o/w, 40 percent for w/o before inversion.",
-        "Preservatives in o/w emulsions lose potency because they partition into the oil phase."
+        "Preservatives in o/w emulsions lose potency because they partition into the oil phase.",
+        "In solutions the solvent is the vehicle, the solute is the dispersed phase, and aqueous solutions are the commonest because water is the cheapest, safest and most tolerated vehicle.",
+        "Syrups are concentrated sugar solutions that self preserve, and elixirs are the hydroalcoholic clear sweetened liquids, while aromatic waters are saturated solutions of volatile oils.",
+        "A suspension holds insoluble particles of 0.5 to 100 micrometres: Stokes' law says fine particles and high viscosity slow settling, and controlled flocculation gives loose redispersible sediment instead of a hard cake."
       ]
     },
     {
