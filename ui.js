@@ -105,6 +105,7 @@
         { id: "ceutics5", title: "Quiz V", desc: "Emulsions", q: 28 },
         { id: "ceutics6", title: "Quiz VI", desc: "Emulsion Agents & Formulation", q: 24 },
         { id: "ceutics7", title: "Quiz VII", desc: "Solutions", q: 24 },
+        { id: "ceutics8", title: "Quiz VIII", desc: "Aqueous Solutions: Syrups", q: 24 },
       ],
       notes: [
         "Emulsifier mechanism decides the film: surfactants give a monomolecular film, acacia and gelatin a multimolecular one, and bentonite or talc a solid particle film.",
