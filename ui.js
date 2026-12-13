@@ -137,8 +137,13 @@
         { id: "physiology4", title: "Quiz IV", desc: "Respiratory System", q: 28 },
         { id: "physiology5", title: "Quiz V", desc: "Digestive System", q: 19 },
         { id: "physiology6", title: "Quiz VI", desc: "Endocrine System", q: 21 },
+        { id: "physiology7", title: "Quiz VII", desc: "Autonomic Nervous System", q: 24 },
       ],
-      notes: []
+      notes: [
+        "Sympathetic is thoracolumbar (T1 to L2) and parasympathetic is craniosacral (III, VII, IX, X plus S2 to S4), and about 75 percent of parasympathetic fibers run in the vagus.",
+        "Alpha receptors contract smooth muscle and beta receptors relax it, the heart is beta, and glycogenolysis and lipolysis are beta effects, so noradrenaline acts mainly on alpha and adrenaline on both.",
+        "Noradrenaline is removed mainly by active reuptake, then by diffusion into blood, then by monoamine oxidase in the nerve ending and catechol-o-methyltransferase in the tissue, while acetylcholine is destroyed by acetylcholinesterase."
+      ]
     },
     {
       id: "scientific-writing",
