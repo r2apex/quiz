@@ -38,9 +38,11 @@
         { id: "organic5", title: "Quiz V", desc: "Furan & Thiophene", q: 18 },
         { id: "organic6", title: "Quiz VI", desc: "Indole & Isoindole", q: 17 },
         { id: "organic7", title: "Quiz VII", desc: "IR Theory & Instrumentation", q: 11 },
-        // { id: "organic8", title: "Quiz VIII", desc: "IR Interpretation", q: 0 },
+        { id: "organic8", title: "Quiz VIII", desc: "IR Interpretation", q: 24 },
+        { id: "organic9", title: "Quiz IX", desc: "1H NMR", q: 24 },
+        { id: "organic10", title: "Quiz X", desc: "Mass Spectrometry", q: 24 },
       ],
-      notes: ["Why E.S.R on pyridine is difficult: Due to the deactivating effect of the Nitrogen atom","Why electrophiles do not attack positions 2, 4, and 6:  Due to the deactivation effect exerted by Nitrogen on these specific positions","Friedel-Crafts (F.C) reactions:  Do not occur for pyridine because of the deactivating effect of Nitrogen.","Pyridine is a basic compound: It has a localized lone pair lying in an sp^2 orbital, while the $\pi$ electrons lie in a $2pz$ orbital; therefore, they are perpendicular to each other, leaving the lone pair free for protonation.","Piperidine is more basic than pyridine:Piperidine's lone pair is found in an $sp^3$ orbital, whereas pyridine's lone pair is present in an sp^2 orbital "]
+      notes: ["Why E.S.R on pyridine is difficult: Due to the deactivating effect of the Nitrogen atom","Why electrophiles do not attack positions 2, 4, and 6:  Due to the deactivation effect exerted by Nitrogen on these specific positions","Friedel-Crafts (F.C) reactions:  Do not occur for pyridine because of the deactivating effect of Nitrogen.","Pyridine is a basic compound: It has a localized lone pair lying in an sp^2 orbital, while the $\pi$ electrons lie in a $2pz$ orbital; therefore, they are perpendicular to each other, leaving the lone pair free for protonation.","Piperidine is more basic than pyridine:Piperidine's lone pair is found in an $sp^3$ orbital, whereas pyridine's lone pair is present in an sp^2 orbital ", "IR: find C=O first. About 1715 = normal ketone, above 1720 = anhydride or a strained ring, below 1700 = conjugated or hydrogen bonded.", "Carboxylic acid is the only O-H that stretches down to 2500 cm-1: a broad band from 3200 to 2500 with a C=O band means COOH.", "N-H count tells the amine: primary = two peaks, secondary = one, tertiary = none.", "Benzene substitution from out-of-plane bending: two bands at 730 and 696 = monosubstituted, one band at 790-840 = para.", "Alkene geometry from bending: cis about 690, trans about 970, gem about 890, monosubstituted 900 and 1000.", "Hooke's law in one line: a stronger bond raises the frequency, heavier atoms lower it, which is why C-D sits below C-H.", "IR versus NMR: IR says which groups are present, NMR says how many protons of each kind and what sits next to them.", "NMR in one look: number of signals = kinds of protons, intensity = how many, position = environment, splitting = neighbours.", "n+1 rule: n neighbours give n+1 lines, and the spacing is J in Hz, the same on both coupled partners.", "Ring current: aromatic protons outside the ring are deshielded near 7, protons inside are shielded and can go negative.", "MS in one line: the molecular ion gives the molecular weight, the base peak is the most intense at 100 percent, and M+1 and M+2 give the formula.", "Chlorine says one to three (M+2 is a third of M+.), bromine says one to one (M+2 equals M+.).", "Nitrogen rule: an even molecular ion means an even number of nitrogens, and zero counts as even."]
     },
     {
       id: "biochemistry1",
@@ -71,8 +73,11 @@
         { id: "pharmacology5", title: "Quiz V", desc: "Drug Excretion & Elimination Kinetics", q: 24 },
         { id: "pharmacology6", title: "Quiz VI", desc: "Pharmacodynamics", q: 28 },
         { id: "pharmacology7", title: "Quiz VII", desc: "Mechanisms of Drug A. & Types of Antagonism", q: 28 },
+        { id: "pharmacology8", title: "Quiz VIII", desc: "Signaling Mechanisms & Drug Action", q: 24 },
+        { id: "pharmacology9", title: "Quiz IX", desc: "Dose-Response Curves & Receptor Regulation", q: 24 },
+        { id: "pharmacology10", title: "Quiz X", desc: "Drug Interactions & ADRs", q: 24 },
       ],
-      notes: []
+      notes: ["Four receptor types in one line: ion channel = milliseconds, G protein = seconds through cAMP or IP3, tyrosine kinase = insulin and growth factors, nuclear = hours through gene expression.", "Gs raises cAMP, Gi lowers it: salbutamol raises it and the bronchi relax, propranolol lowers it and they tighten.", "Steroid and thyroid hormones are lipid soluble, so their receptors sit inside the cell, not on the membrane.", "Nuclear receptor effects start in 30 minutes to hours and outlast the drug, because the proteins it made turn over slowly.", "HSP-90 keeps the nuclear receptor quiet until the ligand arrives; then it leaves and the receptor enters the nucleus.", "cAMP is neither good nor bad in itself: it relaxes bronchial muscle, speeds the heart and releases liver glucose, depending on the cell."]
     },
     {
       id: "ceutics1",
