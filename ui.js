@@ -103,8 +103,16 @@
         { id: "ceutics3", title: "Quiz III", desc: "Calculation 1", q: 29 },
         { id: "ceutics4", title: "Quiz IV", desc: "Calculation 2", q: 23 },
         { id: "ceutics5", title: "Quiz V", desc: "Emulsions", q: 28 },
+        { id: "ceutics6", title: "Quiz VI", desc: "Emulsion Agents & Formulation", q: 24 },
       ],
-      notes: []
+      notes: [
+        "Emulsifier mechanism decides the film: surfactants give a monomolecular film, acacia and gelatin a multimolecular one, and bentonite or talc a solid particle film.",
+        "Emulsion type follows the emulsifier: water soluble gives o/w, oil soluble gives w/o, and HLB 8 to 18 means o/w.",
+        "Acacia is the oral emulsifier, tragacanth is only a thickener, and the sterol agents such as beeswax give w/o.",
+        "Anionic soaps work at alkaline pH, cationic quaternary compounds at acidic pH and they are antimicrobial, lecithin is the amphoteric one, and non-ionic agents are the largest and most pH tolerant group.",
+        "Internal phase limits: 50 to 74 percent for o/w, 40 percent for w/o before inversion.",
+        "Preservatives in o/w emulsions lose potency because they partition into the oil phase."
+      ]
     },
     {
       id: "physiology",
