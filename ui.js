@@ -140,6 +140,7 @@
         { id: "physiology7", title: "Quiz VII", desc: "Autonomic Nervous System", q: 24 },
         { id: "physiology8", title: "Quiz VIII", desc: "Muscle & Nerve", q: 24 },
         { id: "physiology9", title: "Quiz IX", desc: "Blood Groups, Rh Factor & Transfusion", q: 24 },
+        { id: "physiology10", title: "Quiz X", desc: "Circulation 2: Arterial Blood Pressure & Haemorrhage", q: 24 },
       ],
       notes: [
         "Sympathetic is thoracolumbar (T1 to L2) and parasympathetic is craniosacral (III, VII, IX, X plus S2 to S4), and about 75 percent of parasympathetic fibers run in the vagus.",
