@@ -160,6 +160,7 @@
         { id: "scientific-writing4", title: "Quiz IV", desc: "Teaching & Presentations", q: 24 },
         { id: "scientific-writing5", title: "Quiz V", desc: "Writing a Scientific Article", q: 24 },
         { id: "scientific-writing6", title: "Quiz VI", desc: "Authors & Word Usage", q: 24 },
+        { id: "scientific-writing7", title: "Quiz VII", desc: "Punctuation & Abbreviations", q: 24 },
       ],
       notes: [
         "Communication is a two way process of exchanging data, information, ideas and emotions, and the model has five elements: sender, message, receiver, feedback and barriers.",
@@ -168,7 +169,8 @@
         "55 to 95 percent of communication is nonverbal, kinesics is body movement and proxemics is space, with intimate under 45 cm, personal 45 cm to 1.2 m, social 1.2 to 3.6 m and public beyond that.",
         "Barriers come in four groups: environmental, personal, administrative and timing, and listening well means summarizing, paraphrasing, empathic responding and matching nonverbal behaviour.",
         "For slides: the 5/5/5 rule, one idea per slide, dark text on light background with the lights on, and never read the slides; for posters the viewer gives about 90 seconds and should follow it in under 5 minutes.",
-        "A paper runs title, abstract (written last), contents, introduction, methodology, results, discussion, conclusion, references then appendices, with table captions above and figure captions below."
+        "A paper runs title, abstract (written last), contents, introduction, methodology, results, discussion, conclusion, references then appendices, with table captions above and figure captions below.",
+        "Semicolons join independent clauses that are closely linked or contain internal commas, colons follow a complete sentence to explain or list, and a semicolon before that is or namely introduces an independent clause."
       ]
     },
     {
