@@ -159,6 +159,7 @@
         { id: "scientific-writing3", title: "Quiz III", desc: "Barriers & Empathic Listening", q: 24 },
         { id: "scientific-writing4", title: "Quiz IV", desc: "Teaching & Presentations", q: 24 },
         { id: "scientific-writing5", title: "Quiz V", desc: "Writing a Scientific Article", q: 24 },
+        { id: "scientific-writing6", title: "Quiz VI", desc: "Authors & Word Usage", q: 24 },
       ],
       notes: [
         "Communication is a two way process of exchanging data, information, ideas and emotions, and the model has five elements: sender, message, receiver, feedback and barriers.",
@@ -740,6 +741,3 @@
     if (document.body.hasAttribute('data-features')) mountFeatures();
   });
 })();
-
-
-// redeploy
